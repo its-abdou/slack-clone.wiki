@@ -1,4 +1,4 @@
-<html><head></head><body><h1>📚 Documentation TP3 - Slack Clone</h1>
+<html><head></head><body><h1> Documentation TP3 - Slack Clone</h1>
 <blockquote>
 <p><strong>Plateforme de Communication Collaborative</strong><br>
 Version 1.0 | Gestion de Projet Logiciel | 2024-2025</p>
