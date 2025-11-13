@@ -31,3 +31,6 @@
 
 - **Clerk** : @clerk/clerk-react (v5.37.0), @clerk/express (v1.7.4)
 - **Sécurité** : JWT tokens, HTTPS, CORS
+
+> Retour à [Home](Home) | Précédent : [Modèle de User Story](Modèle-de-User-Story) | Suivant : [US-02 : Canaux de Communication](US-02-:-Canaux-de-Communication)
+
