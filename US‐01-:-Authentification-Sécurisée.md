@@ -1,4 +1,3 @@
-# US-01 : Authentification Sécurisée
 **En tant qu'** utilisateur,  
 **Je veux** me connecter avec Google ou GitHub,  
 **Afin de** accéder à la plateforme de manière sécurisée.
