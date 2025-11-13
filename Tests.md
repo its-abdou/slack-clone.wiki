@@ -104,3 +104,5 @@ npm run build
 | Time to Interactive      | **2.8 s**  |
 | Lighthouse Score         | **85/100** |
 | Build time (frontend)    | **45 s**   |
+
+> Retour à [Home](Home) | Précédent : [Sprint Backlog](Sprint-Backlog) | Suivant : [Récapitulatif du Projet](Récapitulatif-du-Projet)
