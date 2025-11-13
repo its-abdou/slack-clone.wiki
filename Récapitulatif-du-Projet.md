@@ -134,3 +134,5 @@ Le projet Slack Clone a atteint **100% de ses objectifs** dans les délais. L'ap
 - ⚠️ Features entreprise (SSO)
 
 **Impact pédagogique** : Maîtrise de la stack MERN, pratique Agile, expérience DevOps complète.
+
+> Retour à [Home](Home) | Précédent : [Tests](Tests) | Suivant : [Notes de Contribution](Notes-de-Contribution)
