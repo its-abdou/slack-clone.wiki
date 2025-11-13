@@ -34,3 +34,5 @@
 
 - **Stream Chat** : stream-chat-react (v13.3.0)
 - **UI** : TailwindCSS, Lucide Icons
+
+> Retour à [Home](Home) | Précédent : [US-01 : Authentification Sécurisée](US-01-:-Authentification-Sécurisée) | Suivant : [US-03 : Appels Vidéo](US-03-:-Appels-Vidéo)
