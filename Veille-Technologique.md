@@ -104,3 +104,5 @@
 - Apps natives (React Native)
 - Marketplace plugins
 - Voice channels (Discord-style)
+
+> Retour à [Home](Home) | Précédent : [Architecture](Architecture) | Suivant : [Modèle de User Story](Modèle-de-User-Story)
