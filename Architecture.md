@@ -183,4 +183,4 @@ Event Trigger                    Inngest Server              Function Handler
 - **Caching** : React Query cache côté client
 
 ---
-> Retour à [Home](Home) | Précédent : [Home](Home) | Suivant : [Architecture](Architecture)
+> Retour à [Home](Home) | Précédent : [Présentation](Présentation) | Suivant : [Veille Technologique](Veille-Technologique)
