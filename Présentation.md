@@ -1,5 +1,3 @@
-# Présentation du Projet
-
 ## Vue d'ensemble
 
 **Slack Clone** est une plateforme de collaboration en temps réel construite avec la stack MERN (MongoDB, Express, React, Node.js). Le projet intègre messagerie instantanée, appels vidéo, partage de fichiers et authentification sécurisée.
