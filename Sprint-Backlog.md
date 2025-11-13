@@ -84,3 +84,5 @@ Le projet est organisé en 3 sprints de 2 semaines chacun, avec un total de 29 S
 ### Sprint 3
 **Positif** : CI/CD automatisé efficace  
 **Amélioration** : Optimisation des images Docker
+
+> Retour à [Home](Home) | Précédent : [US-04 : Déploiement Docker](US-04-:-Déploiement-Docker) | Suivant : [Tests](Tests)
