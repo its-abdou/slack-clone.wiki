@@ -87,5 +87,3 @@ brew install pandoc      # macOS
 ---
 
 > **"Built for teams that value clarity, speed, and connection — a truly modern Slack experience."**
-
-> Précédent : — | Suivant : [Présentation](Présentation)
