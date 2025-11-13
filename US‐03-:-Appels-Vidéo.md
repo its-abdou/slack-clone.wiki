@@ -31,3 +31,5 @@
 - **Stream Video SDK** : @stream-io/video-react-sdk (v1.19.2)
 - **WebRTC** : Peer-to-peer via Stream SFU
 - **Permissions** : Navigator.mediaDevices API
+
+> Retour à [Home](Home) | Précédent : [US-02 : Canaux de Communication](US-02-:-Canaux-de-Communication) | Suivant : [US-04 : Déploiement Docker](US-04-:-Déploiement-Docker)
